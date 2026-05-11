@@ -1,0 +1,9 @@
+# ── Ambientes virtuais Python ─────────────────────────────────────────────────
+venv/
+.venv/
+env/
+training/venv/
+training/.venv/
+tensorflowlite/tf_env/
+
+
